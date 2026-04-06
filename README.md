@@ -1,4 +1,4 @@
-# Personal Project Calculator
+# java-vue-calculator
 
 Full-stack personal calculator project with:
 
@@ -66,4 +66,3 @@ This repository documents a personal learning project built step by step, starti
 - Vue 3
 - Vite
 - CSS
-
