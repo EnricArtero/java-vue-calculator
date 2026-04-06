@@ -1,7 +1,8 @@
 {
   "name": "java-vue-calculator-frontend",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "Vue frontend for the java-vue-calculator personal project",
   "type": "module",
   "scripts": {
     "dev": "vite",

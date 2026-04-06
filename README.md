@@ -1,10 +1,38 @@
 # java-vue-calculator
 
-Full-stack personal calculator project with:
+A personal calculator project built in two stages:
 
-- a Java console backend built to practice core programming fundamentals
-- a Vue 3 frontend with a polished responsive UI
-- features such as operation history, last result, memory controls, keyboard support, and local persistence
+- a Java console backend created to practice programming fundamentals
+- a Vue 3 frontend designed as a polished, responsive calculator experience
+
+The repository shows the evolution from a terminal-based calculator to a more complete frontend application with state, memory, history, and keyboard support.
+
+## Features
+
+### Java backend
+
+- Basic arithmetic operations
+- Input validation for numeric values
+- Operation history
+- Last-result tracking
+- Calculator memory flow through menu-driven interaction
+
+### Vue frontend
+
+- Responsive calculator layout
+- Real-time display updates
+- Basic operations and percentage handling
+- Memory actions: `MS`, `MR`, `MC`
+- Recent history panel
+- Keyboard shortcuts
+- Persistent state with `localStorage`
+
+## Tech Stack
+
+- Java
+- Vue 3
+- Vite
+- CSS
 
 ## Project Structure
 
@@ -13,16 +41,11 @@ backend/   Java console calculator
 frontend/  Vue 3 + Vite frontend calculator
 ```
 
-## Backend
+## Getting Started
 
-The backend is a Java console application organized into small focused classes:
+### Backend
 
-- `Main.java`: application flow and input handling
-- `Calculadora.java`: arithmetic operations
-- `Menu.java`: menu rendering and option validation
-- `Historial.java`: operation history management
-
-### Run the backend
+Run the Java console application:
 
 ```powershell
 cd backend
@@ -30,18 +53,9 @@ javac Main.java Calculadora.java Menu.java Historial.java
 java backend.Main
 ```
 
-## Frontend
+### Frontend
 
-The frontend is a Vue 3 application created with Vite. It includes:
-
-- responsive calculator layout
-- dynamic display and keypad
-- keyboard shortcuts
-- recent history panel
-- memory actions (`MS`, `MR`, `MC`)
-- localStorage persistence
-
-### Run the frontend
+Install dependencies and start the Vue app:
 
 ```powershell
 cd frontend
@@ -49,20 +63,41 @@ npm install
 npm run dev
 ```
 
-### Build the frontend
+Create a production build:
 
 ```powershell
 cd frontend
 npm run build
 ```
 
-## Why This Project
+## Backend Design
 
-This repository documents a personal learning project built step by step, starting from a Java console calculator and evolving into a more complete frontend application. The goal is to show progression, clean structure, and practical problem solving.
+The backend is intentionally split into small focused classes:
 
-## Tech Stack
+- `Main.java`: program flow and interaction wiring
+- `Calculadora.java`: arithmetic operations
+- `Menu.java`: menu display and option validation
+- `Historial.java`: history storage and rendering
 
-- Java
-- Vue 3
-- Vite
-- CSS
+## Frontend Design
+
+The frontend is implemented as a Vue single-page app with:
+
+- a custom calculator layout
+- reusable button-driven interaction
+- persistent calculator state
+- responsive behavior for desktop and smaller screens
+
+## Project Goal
+
+This project was built as a personal learning exercise with a deliberate step-by-step approach. The objective was not only to finish a calculator, but to practice:
+
+- programming fundamentals in Java
+- code organization
+- UI implementation with Vue
+- moving from console logic to frontend interaction
+
+## License
+
+This project is licensed under the MIT License. See the `LICENSE` file for details.
+
